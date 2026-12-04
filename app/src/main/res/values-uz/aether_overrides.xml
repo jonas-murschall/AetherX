@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_notification_settings_sound_element_default">"Aether standarti"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Aetherlarning yoʻqolishi"</string>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Chaqiruv qabul qilinmaydi. Chaqiruvchidan yangi Aether X ilovasidan foydalanishi mumkinligini so‘rang."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X ushbu Android versiyasida Bluetooth audio qurilmalaridan foydalanishni qoʻllab-quvvatlamaydi. Iltimos, boshqa audio qurilmani tanlang."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Maxsus Aether X qo‘ng‘iroqlar bazasi URL manzili"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Aether X qo\'ng\'irog\'iga maxsus asosiy url or\'natish"</string>
+  <string name="screen_incoming_call_subtitle_android">"Kiruvchi Aether X qoʻngʻirogʻi"</string>
+</resources>

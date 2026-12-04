@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_notification_settings_sound_element_default">"Aether - défaut"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Aether - doux"</string>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Appel non pris en charge. Demandez à l’appelant s’il peut utiliser la nouvelle application Aether X pour vous appeler."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X ne prend pas en charge l’utilisation d’accessoires Bluetooth dans cette version d’Android. Sélectionnez une autre sortie audio."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"URL de base pour Aether X personnalisée"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Configurer une URL de base pour Aether X."</string>
+  <string name="screen_incoming_call_subtitle_android">"Appel Aether X entrant"</string>
+</resources>

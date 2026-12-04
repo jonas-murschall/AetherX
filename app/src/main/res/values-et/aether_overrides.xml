@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_notification_settings_sound_element_default">"Aetheri vaikimisi väärtus"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Elemendi hajumine"</string>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Kõne pole nende rakenduste vahel toetatud. Palun küsi teiselt osapoolelt, kas ta oleks nõus kasutama Aether X rakendust."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X ei võimalda selles Androidi versioonis Bluetoothi heliseadmete kasutamist. Palun vali mõni muu heliseade."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Aether Xi kohandatud teenuseaadress"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Seadista kohandatud teenuseaadress Aether Xi jaoks."</string>
+  <string name="screen_incoming_call_subtitle_android">"Saabuv Aether Xi kõne"</string>
+</resources>

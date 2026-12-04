@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Nepodporovaný hovor. Opýtajte sa, či volajúci môže použiť novú aplikáciu Aether X."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X nepodporuje používanie zvukových zariadení Bluetooth v tejto verzii systému Android. Vyberte iné zvukové zariadenie."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Vlastná Aether X základná URL adresa"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Nastaviť vlastnú základnú URL adresu pre Aether X."</string>
+  <string name="screen_incoming_call_subtitle_android">"Prichádzajúci hovor Aether X"</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_about_aether_subtitle">"Ein sicherer Messenger."</string>
+    <string name="screen_settings_liquid_glass">"Liquid Glass (Startbildschirm)"</string>
+    <string name="screen_settings_liquid_glass_description">"Glas-Effekt auf der Home-Leiste, dem Plus-Button und dem Start-Chat-Menü."</string>
+    <string name="screen_settings_liquid_glass_settings">"Liquid Glass (Einstellungen)"</string>
+    <string name="screen_settings_liquid_glass_settings_description">"Leichterer Glas-Look auf der oberen Leiste in den Einstellungen."</string>
+    <string name="screen_settings_liquid_glass_chats">"Liquid Glass (Chats)"</string>
+    <string name="screen_settings_liquid_glass_chats_description">"Glas-Effekt auf der Chat-Leiste, dem Composer und dem Anhang-Menü."</string>
+    <string name="screen_settings_liquid_glass_room_profiles">"Liquid Glass in Raumprofilen"</string>
+    <string name="screen_settings_liquid_glass_room_profiles_description">"Glas-Effekt auf den Zurück- und Steuerflächen in Raumprofilen und Raumeinstellungen."</string>
+</resources>

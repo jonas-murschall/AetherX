@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_notification_settings_sound_element_default">"Aether 기본 설정"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Aether Fade"</string>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"지원되지 않는 통화입니다. 발신자에게 새로운 Aether X 앱을 사용할 수 있는지 문의하시기 바랍니다."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X은 이 Android 버전에서 Bluetooth 오디오 장치 사용을 지원하지 않습니다. 다른 오디오 장치를 선택하세요."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"사용자 정의 요소 호출 베이스 URL"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Aether X에 대한 사용자 지정 기본 URL을 설정하세요."</string>
+  <string name="screen_incoming_call_subtitle_android">"Aether X 전화 수신"</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_advanced_settings_element_call_base_url">"მორგებული Aether X-ის ზარის საბაზისო URL"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"დააყენეთ საბაზისო URL Aether X-ის ზარებისათვის."</string>
+</resources>

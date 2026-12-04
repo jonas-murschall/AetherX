@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_recovery_key_confirm_success_content">"This device is now verified. You can read and send messages securely."</string>
+    <string name="screen_recovery_key_confirm_not_verified">"The recovery key was accepted, but this device is still not verified. Try again."</string>
+</resources>

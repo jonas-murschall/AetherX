@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Cuộc gọi không được hỗ trợ. Hãy hỏi xem người gọi có thể sử dụng ứng dụng Aether X mới hay không."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Ứng dụng Aether X không hỗ trợ sử dụng thiết bị âm thanh Bluetooth trên phiên bản Android này. Vui lòng chọn thiết bị âm thanh khác."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Địa chỉ tùy chỉnh máy chủ cuộc gọi Aether X"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Đặt địa chỉ máy chủ cuộc gọi tùy chỉnh cho Aether X."</string>
+  <string name="screen_incoming_call_subtitle_android">"Cuộc gọi Aether X đến"</string>
+</resources>

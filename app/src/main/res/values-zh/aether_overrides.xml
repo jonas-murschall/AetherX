@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_notification_settings_sound_element_default">"Aether 默认"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Aether 淡入"</string>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"不受支持的通话。询问呼叫方是否可以使用新的 Aether X app。"</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X 不支持在此 Android 版本中使用蓝牙音频设备。请选择其它音频设备。"</string>
+  <string name="screen_advanced_settings_element_call_base_url">"自定义 Aether X 基础 URL"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"为 Aether X 设置基础 URL。"</string>
+  <string name="screen_incoming_call_subtitle_android">"Aether X 来电"</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_notification_settings_sound_element_default">"Aetherin oletus"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Aether Fade"</string>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Puhelu, jota ei tueta. Kysy, voiko soittaja käyttää uutta Aether X -sovellusta."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X ei tue Bluetooth-äänilaitteiden käyttöä tässä Android-versiossa. Valitse toinen äänilaite."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Mukautettu Aether X URL-osoite"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Aseta mukautettu URL-osoite Aether Xille."</string>
+  <string name="screen_incoming_call_subtitle_android">"Saapuva Aether X -puhelu"</string>
+</resources>

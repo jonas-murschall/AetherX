@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Desteklenmeyen çağrı. Arayanın yeni Aether X uygulamasını kullanıp kullanamayacağını sorun."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Aether X Araması, bu Android sürümünde Bluetooth ses cihazlarını desteklemiyor. Lütfen farklı bir ses cihazı seçin."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Özel Aether X temel URL\'si"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Aether X için özel bir temel URL ayarlayın."</string>
+  <string name="screen_incoming_call_subtitle_android">"Gelen Aether X"</string>
+</resources>

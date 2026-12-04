@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Trucada no compatible. Comprova si la persona que truca està utilitzant la nova aplicació Aether X."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"URL base d\'Aether X personalitzat"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Estableix un URL base personalitzat d\'Aether X."</string>
+  <string name="screen_incoming_call_subtitle_android">"Aether X entrant"</string>
+</resources>

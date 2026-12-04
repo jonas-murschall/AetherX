@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aether_chat_design_title">"Chat background"</string>
+    <string name="aether_chat_design_default">"Default"</string>
+    <string name="aether_chat_design_custom">"Custom photo"</string>
+    <string name="aether_chat_design_custom_pick">"Choose photo"</string>
+    <string name="aether_chat_design_custom_change">"Change photo"</string>
+    <string name="aether_chat_design_custom_remove">"Remove photo"</string>
+    <string name="aether_room_edit_sheet_title">"Edit chat"</string>
+    <string name="aether_room_edit_sheet_save">"Save"</string>
+</resources>

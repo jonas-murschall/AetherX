@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aether X brand overrides. App resources win over library translations for the same name and locale. -->
+<resources>
+  <string name="screen_onboarding_welcome_title">"Aether X"</string>
+  <string name="screen_room_timeline_legacy_call">"Galwad heb ei chefnogi. Gofynnwch a all y galwr ddefnyddio\'r ap Aether X newydd."</string>
+  <string name="call_invalid_audio_device_bluetooth_devices_disabled">"Nid yw Aether X yn cefnogi defnyddio dyfeisiau sain Bluetooth yn y fersiwn Android hon. Dewiswch ddyfais sain wahanol."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"URL sylfaen Galwad Aether X Cyfaddas"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Gosod URL sylfaen cyfaddas ar gyfer Galwad Aether X."</string>
+  <string name="screen_incoming_call_subtitle_android">"Galwad Aether X"</string>
+</resources>
